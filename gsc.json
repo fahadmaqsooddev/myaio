@@ -1,0 +1,37 @@
+{
+    "success": true,
+    "data": {
+        "organic": {
+            "keywords": "--",
+            "traffic": "--",
+            "impressions": "--",
+            "ctr": "--",
+            "avg_position":"--"
+        },
+        "positions": {
+            "position_1": "--",
+            "position_2_3": "--",
+            "position_4_10": "--",
+            "position_11_20": "--",
+            "position_21_50": "--",
+            "position_51_100": "--",
+            "improved": "--",
+            "declined": "--"
+        },
+        "growth": {
+            "keywords_change": "--",
+            "traffic_change": "--",
+            "impressions_change": "--"
+        }
+    },
+    "metadata": {
+        "fetched_at": "2025-08-25T08:54:44+00:00",
+        "response_time": 4.64,
+        "site_url": "https://speedygarageservices.com/",
+        "country": "global",
+        "date_range": {
+            "start": "2024-08-20",
+            "end": "2025-08-20"
+        }
+    }
+}

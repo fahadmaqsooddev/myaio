@@ -1,0 +1,4 @@
+[
+  { "name": "United States", "iso2": "US", "dialCode": "+1", "flag": "🇺🇸" },
+  { "name": "Canada", "iso2": "CA", "dialCode": "+1", "flag": "🇨🇦" }
+]

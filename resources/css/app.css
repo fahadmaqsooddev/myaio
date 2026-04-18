@@ -1,0 +1,473 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+main{
+  background: #0B0B1F !important;
+}
+
+div:where(.swal2-container) div:where(.swal2-popup) {
+  background: #131327 !important;
+  color: #fff !important;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@100;200;300;400;500;600;700;800;900&display=swap');
+.urbanist-heading {
+  font-family: 'Urbanist', sans-serif;
+}
+/* NProgress custom styles */
+#nprogress {
+    pointer-events: none;
+}
+
+#nprogress .bar {
+    background: #4F46E5;
+    position: fixed;
+    z-index: 1031;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+}
+
+#nprogress .peg {
+    display: block;
+    position: absolute;
+    right: 0px;
+    width: 100px;
+    height: 100%;
+    box-shadow: 0 0 10px #4F46E5, 0 0 5px #4F46E5;
+    opacity: 1.0;
+    transform: rotate(3deg) translate(0px, -4px);
+}
+
+/* Route transition animations */
+.page-enter-active,
+.page-leave-active {
+    transition: opacity 0.3s ease;
+}
+
+.page-enter-from,
+.page-leave-to {
+    opacity: 0;
+}
+
+.date-pretty::-webkit-input-placeholder { color: transparent; }
+  .date-pretty:-ms-input-placeholder { color: transparent; }
+  .date-pretty::placeholder { color: transparent; }
+  .group:hover .group-hover\:opacity-100 {
+    opacity: 1 !important;
+  }
+  
+/* Modern DataTables v2+ CSS Styling */
+.datatable-container {
+  padding: 0;
+}
+
+.swal2-validation-message {
+ color:lightcoral !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  margin-top: 10px !important;
+  background: #131327 !important;
+  border: 1px solid #515151 !important;
+}
+
+/* Length control (entries per page) - Left side */
+.dt-container .dt-length {
+  float: left !important;
+  margin: 16px 0 16px 24px !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+}
+
+.dt-container .dt-length select.dt-input {
+  border: 1px solid #515151 !important;
+  border-radius: 6px !important;
+  padding: 4px 8px !important;
+  font-size: 14px !important;
+  background: bg-transparent !important;
+  margin-right: 8px !important;
+  color: #ffffff !important;
+}
+
+.dt-container .dt-length label {
+  font-weight: normal !important;
+  color: #374151 !important;
+}
+
+/* Info text - Left side, below length */
+.dt-container .dt-info {
+  float: left !important;
+  clear: left !important;
+  margin: 8px 0 16px 24px !important;
+  font-size: 14px !important;
+  color: #6b7280 !important;
+}
+
+/* Pagination - Right side */
+.dt-container .dt-paging {
+  float: right !important;
+  margin: 8px 24px 16px 0 !important;
+}
+
+.dt-container .dt-paging nav {
+  display: flex !important;
+  gap: 4px !important;
+}
+
+.dt-container .dt-paging-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 6px 12px !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  background: white !important;
+  color: #374151 !important;
+  text-decoration: none !important;
+  font-size: 14px !important;
+  cursor: pointer !important;
+  min-width: 36px !important;
+  height: 36px !important;
+}
+
+.dt-container .dt-paging-button:hover:not(.disabled) {
+  background: #f3f4f6 !important;
+  border-color: #9ca3af !important;
+}
+
+.dt-container .dt-paging-button.current {
+  background: #2B82F7 !important;
+  border-color: #2B82F7 !important;
+  color: white !important;
+}
+
+.dt-container .dt-paging-button.disabled {
+  color: #9ca3af !important;
+  cursor: not-allowed !important;
+  opacity: 0.5 !important;
+}
+
+.dt-container .dt-paging-button.disabled:hover {
+  background: white !important;
+  border-color: #d1d5db !important;
+}
+
+/* Table styling */
+.dt-container table.dataTable {
+  margin: 0 !important;
+  border-collapse: collapse !important;
+  width: 100% !important;
+}
+
+.dt-container table.dataTable thead th {
+  background-color: #f9fafb !important;
+  padding: 12px 24px !important;
+  border-bottom: 1px solid #e5e7eb !important;
+  font-weight: 600 !important;
+  color: #374151 !important;
+  font-size: 12px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  text-align: left !important;
+}
+
+.dt-container table.dataTable tbody td {
+  padding: 16px 24px !important;
+  border-bottom: 1px solid #f3f4f6 !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+  text-align: left !important;
+}
+
+.dt-container table.dataTable tbody tr:hover {
+  background-color: #f9fafb !important;
+}
+
+/* NO DATA STYLING - This is the key part */
+.dt-container table.dataTable tbody .dt-empty {
+  text-align: center !important;
+  padding: 60px 24px !important;
+  color: #9ca3af !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+}
+
+/* Alternative approach for empty table */
+.dt-container .dt-empty-footer tbody td {
+  text-align: center !important;
+  padding: 60px 24px !important;
+  color: #9ca3af !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  vertical-align: middle !important;
+}
+
+/* DataTables empty message styling */
+.dt-container tbody td.dataTables_empty {
+  text-align: center !important;
+  padding: 60px 24px !important;
+  color: #9ca3af !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  vertical-align: middle !important;
+}
+
+/* Custom empty state with icon */
+.dt-container .empty-state {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 60px 24px !important;
+  color: #9ca3af !important;
+}
+
+.dt-container .empty-state-icon {
+  width: 48px !important;
+  height: 48px !important;
+  margin-bottom: 16px !important;
+  opacity: 0.5 !important;
+}
+
+.dt-container .empty-state-text {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  color: #9ca3af !important;
+}
+
+/* Column header styling */
+.dt-container .dt-column-header {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.dt-container .dt-column-title {
+  flex: 1 !important;
+}
+
+.dt-container .dt-column-order {
+  opacity: 0.5 !important;
+  cursor: pointer !important;
+}
+
+.dt-container .dt-column-order:hover {
+  opacity: 1 !important;
+}
+
+/* Clear floats */
+.dt-container::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Hide search filter */
+.dt-container .dt-search {
+  display: none !important;
+}
+
+/* Vue Tel Input Styling */
+:deep(.vue-tel-input) {
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+}
+
+:deep(.vue-tel-input:focus-within) {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 1px #8b5cf6;
+}
+
+:deep(.vue-tel-input .vti__dropdown) {
+  border-radius: 0.5rem 0 0 0.5rem;
+  border-right: 1px solid #d1d5db;
+}
+
+:deep(.vue-tel-input .vti__input) {
+  border: none;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+:deep(.vue-tel-input .vti__input:focus) {
+  outline: none;
+  box-shadow: none;
+}
+
+:deep(.vue-tel-input .vti__dropdown:hover) {
+  background-color: #f9fafb;
+}
+
+:deep(.vue-tel-input .vti__dropdown-list) {
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dt-container .dt-length,
+  .dt-container .dt-info {
+    float: none !important;
+    text-align: center !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+  }
+  
+  .dt-container .dt-paging {
+    float: none !important;
+    text-align: center !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+  }
+}
+
+/* Custom select styling */
+select option {
+  padding: 8px 12px;
+}
+
+/* SweetAlert2 Animation Classes */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -100%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fadeOutUp {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, -100%, 0);
+  }
+}
+
+.animate__animated {
+  animation-duration: 0.3s;
+  animation-fill-mode: both;
+}
+
+.animate__fadeInDown {
+  animation-name: fadeInDown;
+}
+
+.animate__fadeOutUp {
+  animation-name: fadeOutUp;
+}
+
+/* SweetAlert2 Custom Styles */
+:global(.swal2-custom-popup) {
+  border-radius: 12px !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+:global(.swal2-custom-title) {
+  font-weight: 600 !important;
+  font-size: 1.125rem !important;
+}
+
+:global(.swal2-custom-content) {
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+}
+
+:global(.swal2-custom-confirm-button) {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  padding: 8px 16px !important;
+  transition: all 0.2s ease !important;
+}
+
+:global(.swal2-custom-confirm-button:hover) {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+:global(.swal2-custom-cancel-button) {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  padding: 8px 16px !important;
+  transition: all 0.2s ease !important;
+}
+
+:global(.swal2-custom-cancel-button:hover) {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Enhanced scrollbar styling to completely hide arrows */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+    background: transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #bdbdbd;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  /* Completely hide scrollbar buttons/arrows */
+  ::-webkit-scrollbar-button:single-button {
+    display: none;
+    height: 0;
+    width: 0;
+  }
+  
+  ::-webkit-scrollbar-button:single-button:vertical:decrement {
+    display: none;
+  }
+  
+  ::-webkit-scrollbar-button:single-button:vertical:increment {
+    display: none;
+  }
+  
+  ::-webkit-scrollbar-button:single-button:horizontal:decrement {
+    display: none;
+  }
+  
+  ::-webkit-scrollbar-button:single-button:horizontal:increment {
+    display: none;
+  }
+  
+  /* Force hide all scrollbar buttons */
+  ::-webkit-scrollbar-button:start:decrement,
+  ::-webkit-scrollbar-button:end:increment {
+    display: none;
+  }
+  
+  /* For Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #bdbdbd transparent;
+  }
+  
+  /* Remove any potential arrow styling */
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }

@@ -1,0 +1,17 @@
+version: '3.9'
+
+services:
+  laravel-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: laravel-app
+
+    # ✅ Load environment variables from .env (ON SERVER)
+    env_file:
+      - env_stagging
+
+    ports:
+      - "8001:8000"
+      - "5173:5173"
+
